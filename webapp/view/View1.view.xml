@@ -1,0 +1,26 @@
+<mvc:View controllerName="com.demo.b70sapui54.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <VBox id="idVBox">
+                <Button id="idBtn1" text="Button1"></Button>
+                <Button id="idBtn2" text="Button2"></Button>
+            </VBox>
+            <HBox id="idHBox">
+                <Button id="idBtn3" text="Button3"></Button>
+                <Button id="idBtn4" text="Button4"></Button>
+            </HBox>
+
+            <FlexBox id="idFlexBox_s1" justifyContent="End">
+                <Button id="go" text="Go" type="Accept"></Button>
+                <Button id="reject" text="Reject" type="Reject" class="sapUiTinyMarginBegin sapUiTinyMarginEnd"></Button>
+            </FlexBox>
+
+            <FlexBox id="idFlexBox_s2" justifyContent="Center" alignItems="Center" height="100%">
+                <Button id="Button1" text="Btn1" type="Accept"></Button>
+                <Button id="Button2" text="Btn2" type="Reject" class="sapUiTinyMarginBegin sapUiTinyMarginEnd"></Button>
+            </FlexBox>
+        </content>
+    </Page>
+</mvc:View>
